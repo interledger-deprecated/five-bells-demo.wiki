@@ -1,11 +1,22 @@
 Welcome to the Interledger Protocol (ILP) wiki
 
-This wiki is used to consolidate the topics under discussion on the Interledger Payments Community Group mailing list (public-interledger@w3.org).
+### Meetings
+
+The group is currently crowd-sourcing an agenda for our first conference call [[here|Meeting-I]].  
+When this is mature we will schedule a time for the call. 
+
+### Comms
+
+Website: https://interledger.org  
+Twitter: [@interledger](https://twitter.com/interledger)  
+Mailing list: public-interledger@w3.org ([join here](https://www.w3.org/community/interledger/))  
+IRC channel: #interledger on irc.w3.org  
 
 ### Discussion topics
 
-The following topics were distilled from the early conversations on the ILP mailing list and edited by members of the CG:
+The following topics were distilled from the early conversations on the ILP mailing list (public-interledger@w3.org) and edited by members of the CG:
 
+ * [[Use Cases]] for ILP
  * [[Pathfinding]] algorithms and architectures (and routing)
  * [[Querying and Validating Connectors]] (and possibly a registry of trusted connectors)
  * [[Standardized receipt format]] (that instructs a ledger to release an escrow)
